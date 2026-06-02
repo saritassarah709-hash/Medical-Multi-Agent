@@ -1,0 +1,10 @@
+[project]
+name = "medical-multiagents-langgraph"
+version = "0.1.0"
+description = "Projet académique : système multi-agents médical avec LangGraph, FastAPI, MCP et Streamlit."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]

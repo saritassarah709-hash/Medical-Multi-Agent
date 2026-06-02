@@ -1,0 +1,28 @@
+{
+  "general": {
+    "orientation": "Surveillance prudente, repos et hydratation.",
+    "advice": [
+      "Se reposer et éviter les efforts importants.",
+      "Boire suffisamment d'eau.",
+      "Surveiller l'évolution des symptômes.",
+      "Consulter un professionnel de santé en cas d'aggravation."
+    ]
+  },
+  "respiratory": {
+    "orientation": "Surveillance respiratoire prudente.",
+    "advice": [
+      "Se reposer.",
+      "S'hydrater régulièrement.",
+      "Surveiller la fièvre, la toux et la gêne respiratoire.",
+      "Consulter rapidement si les symptômes s'aggravent."
+    ]
+  },
+  "red_flags": {
+    "orientation": "Présence possible de signaux d'alerte : avis médical rapide recommandé.",
+    "advice": [
+      "Ne pas attendre si les symptômes sont sévères ou progressent rapidement.",
+      "Contacter rapidement un médecin ou un service adapté.",
+      "Éviter l'automédication non encadrée."
+    ]
+  }
+}
